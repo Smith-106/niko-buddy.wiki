@@ -1,20 +1,25 @@
-# Niko Buddy v2.7.5 · 文档导航
+# Niko Buddy v2.7.8 · 文档导航
 
 > 完整产品文档托管在 **GitHub Pages 文档站**，本 Wiki 仅作索引入口，不含正文。
 
-**Niko Buddy v2.7.5** 是面向 200 万～300 万字长篇小说的**记忆型 AI 写作桌面系统（写作工作区）**：
+**Niko Buddy v2.7.8** 是面向 200 万～300 万字长篇小说的**记忆型 AI 写作桌面系统（写作工作区）**：
 写前自动提取上下文 → 写后自动沉淀章节记忆 → 图谱追踪关系 → 审查防止崩坏 → 人工确认定稿。
 
 ## 📖 完整文档（主文档面）
 
 👉 **[smith-106.github.io/niko-buddy](https://smith-106.github.io/niko-buddy/)**
-—— 含全文搜索、侧边栏导航与 22 篇产品 / 技术文档。
+—— 含全文搜索、侧边栏导航与 28 篇产品 / 技术文档。
 
 ## 快速导航（分区卡片）
 
-### 🧩 功能（16 篇）
+### 🧩 功能（21 篇）
 
 - [记忆系统](https://smith-106.github.io/niko-buddy/features/memory/)
+- [互动影游](https://smith-106.github.io/niko-buddy/features/interactive-film/)
+- [同人模式](https://smith-106.github.io/niko-buddy/features/fanfic-mode/)
+- [翻译工作台](https://smith-106.github.io/niko-buddy/features/translation/)
+- [封面生成](https://smith-106.github.io/niko-buddy/features/cover/)
+- [项目医生](https://smith-106.github.io/niko-buddy/features/project-doctor/)
 - [角色灵魂](https://smith-106.github.io/niko-buddy/features/character-soul/)
 - [拆书库](https://smith-106.github.io/niko-buddy/features/book-analysis/)
 - [审查系统](https://smith-106.github.io/niko-buddy/features/review/)
@@ -52,3 +57,15 @@
 - [Releases 下载](https://github.com/Smith-106/niko-buddy/releases)
 - [Issues 反馈](https://github.com/Smith-106/niko-buddy/issues)
 - [源码仓库](https://github.com/Smith-106/niko-buddy)
+
+## 🆕 v2.7.8 更新（2026-09-06，notes-only）
+
+> 安装包资产沿用 v2.7.7；源码 tip 已含 64 号实施三轴 20 缺口全部能力。
+
+- 互动影游（节点图 + 情感评估 + ink/HTML 导出 + Play 崩溃续玩）
+- 同人四模式 + 正典合并导入器（Draft-first）
+- 翻译工作台（术语表驱动 + 分段续跑复用预算机）
+- 封面生成（aspect 表驱动 + provider 端口注入 + 幂等）
+- Webhook 守护（HMAC 签名 + 边沿通知）
+- 项目医生（6 基础 + 3 形态诊断）
+- 检索增强（RAG 注入审计 12/12 覆盖 / FTS5 bigram / 查询分解 / multi-query RRF / 分支正史绑定）
