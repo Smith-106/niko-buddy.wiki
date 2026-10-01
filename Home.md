@@ -58,9 +58,9 @@
 - [Issues 反馈](https://github.com/Smith-106/niko-buddy/issues)
 - [源码仓库](https://github.com/Smith-106/niko-buddy)
 
-## 🆕 v2.14.1 更新（2026-10-01，prerelease）
+## 🆕 v2.14.1 更新（2026-10-01，stable Latest）
 
-> 发布语义：prerelease（同周 stable ≤1 约束；验证通过后提升 stable）。下载见 [GitHub Releases](https://github.com/Smith-106/niko-buddy/releases) 与[文档站下载页](https://smith-106.github.io/niko-buddy/download/)。
+> 发布语义：stable Latest（验证通过已提升；GitHub Releases 唯一 stable 最新版）。下载见 [GitHub Releases](https://github.com/Smith-106/niko-buddy/releases) 与[文档站下载页](https://smith-106.github.io/niko-buddy/download/)。
 
 - 九轮评估整改链（R8→R14）：wish 全 i18n、per-project journal TTL 单源、en 零 CJK、违规码仅机读；R10（8.0）→ R14（六维全 10）
 - 依赖审计门归零：npm audit fix 清除 1 high（brace-expansion）+ dompurify + hono 漏洞
