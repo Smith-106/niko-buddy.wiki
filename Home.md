@@ -1,8 +1,8 @@
-# Niko Buddy v2.7.8 · 文档导航
+# Niko Buddy v2.14.1 · 文档导航
 
 > 完整产品文档托管在 **GitHub Pages 文档站**，本 Wiki 仅作索引入口，不含正文。
 
-**Niko Buddy v2.7.8** 是面向 200 万～300 万字长篇小说的**记忆型 AI 写作桌面系统（写作工作区）**：
+**Niko Buddy v2.14.1** 是面向 200 万～300 万字长篇小说的**记忆型 AI 写作桌面系统（写作工作区）**：
 写前自动提取上下文 → 写后自动沉淀章节记忆 → 图谱追踪关系 → 审查防止崩坏 → 人工确认定稿。
 
 ## 📖 完整文档（主文档面）
@@ -57,6 +57,14 @@
 - [Releases 下载](https://github.com/Smith-106/niko-buddy/releases)
 - [Issues 反馈](https://github.com/Smith-106/niko-buddy/issues)
 - [源码仓库](https://github.com/Smith-106/niko-buddy)
+
+## 🆕 v2.14.1 更新（2026-10-01，prerelease）
+
+> 发布语义：prerelease（同周 stable ≤1 约束；验证通过后提升 stable）。下载见 [GitHub Releases](https://github.com/Smith-106/niko-buddy/releases) 与[文档站下载页](https://smith-106.github.io/niko-buddy/download/)。
+
+- 九轮评估整改链（R8→R14）：wish 全 i18n、per-project journal TTL 单源、en 零 CJK、违规码仅机读；R10（8.0）→ R14（六维全 10）
+- 依赖审计门归零：npm audit fix 清除 1 high（brace-expansion）+ dompurify + hono 漏洞
+- 验证：tsc 0 错误；eslint 0 错误；boundaries 4/4；全量测试 14439 通过
 
 ## 🆕 v2.7.8 更新（2026-09-06，notes-only）
 
